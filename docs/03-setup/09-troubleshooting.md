@@ -61,8 +61,8 @@ cat /var/log/omabuntu-install.log
 Automatic backups are stored in `~/.local/share/omakub-backup-{timestamp}/`. You can manually restore specific files:
 
 ```bash
-rm ~/.local/share/omakub
-cp ~/.local/share/omakub-backup-{timestamp} ~/.local/share/omakub
+rm -rf ~/.local/share/omakub
+cp -r ~/.local/share/omakub-backup-{timestamp} ~/.local/share/omakub
 ```
 
 ## Release Upgrade
@@ -101,7 +101,7 @@ Omabuntu is designed and tested against Ubuntu LTS releases. If you are running 
 
 Non-LTS releases may use different package versions or have packages unavailable in the standard repositories. The Omakasui APT repository targets LTS codenames, so installing Omabuntu packages on a non-LTS release may fail or install an incompatible version.
 
-If this happens, check whether the non-LTS codename is listed in the repository sources at `/etc/apt/sources.list.d/omakasui.list`. You may need to manually point it to the closest LTS codename, understanding that this is unsupported and may cause instability.
+If this happens, check whether the non-LTS codename is listed in the repository sources at `/etc/apt/sources.list.d/omakasui.sources`. You may need to manually point it to the closest LTS codename, understanding that this is unsupported and may cause instability.
 
 ### APT Mirror Inconsistencies
 
