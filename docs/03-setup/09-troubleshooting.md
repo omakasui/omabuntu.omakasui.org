@@ -65,6 +65,24 @@ rm ~/.local/share/omakub
 cp ~/.local/share/omakub-backup-{timestamp} ~/.local/share/omakub
 ```
 
+## Release Upgrade
+
+### The repair at the first login stopped
+
+The repair that runs after [upgrading Ubuntu](/manual/configuration/updates#upgrade-ubuntu) is safe to run again. If a download fails or the terminal gets closed, it stays pending and `omakub update` picks it up where it stopped:
+
+```bash
+omakub update
+```
+
+### A language runtime fails after the upgrade
+
+Runtimes that mise built against system libraries, such as Ruby, may need a rebuild on the new release:
+
+```bash
+mise install --force
+```
+
 ## Known Issue
 
 ### `X11` and `Walker`
@@ -91,4 +109,4 @@ Non-LTS Ubuntu releases cycle through their mirror availability as they approach
 
 ### General Advice
 
-If you choose to run Omabuntu on a non-LTS release, be prepared to manually resolve compatibility issues. The recommended path is to upgrade or reinstall to the current LTS (Ubuntu 24.04) and run a fresh Omabuntu installation.
+If you choose to run Omabuntu on a non-LTS release, be prepared to manually resolve compatibility issues. The recommended path is to reinstall a supported LTS (Ubuntu 24.04 or 26.04) and run a fresh Omabuntu installation.

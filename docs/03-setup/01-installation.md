@@ -4,7 +4,7 @@ Get started with Omabuntu on your Ubuntu system
 
 ## Prerequisites
 
-- [A fresh install of Ubuntu Desktop **24.04 LTS**](https://ubuntu.com/download/desktop) on your computer
+- [A fresh install of Ubuntu Desktop **24.04 LTS** or **26.04 LTS**](https://ubuntu.com/download/desktop) on your computer
 - A stable connection, to avoid errors when downloading apps and packages
 
 Installation requires a freshly installed Ubuntu Desktop system. You can try it on an existing installation, but conflicts with already installed applications and configurations may occur, and you'll likely lose much of your customization work.
@@ -13,7 +13,7 @@ Omabuntu can also be installed on a system where Omakub is already present. In t
 
 ## LTS Releases
 
-Omabuntu is designed and tested on **Ubuntu 24.04 LTS** and, going forward, on LTS releases in general. Long-term support releases provide the stability and package predictability that Omabuntu's toolchain depends on, and they are the only versions officially supported.
+Omabuntu is designed and tested on **Ubuntu 24.04 LTS** and **26.04 LTS**, and going forward on LTS releases in general. To move an existing installation from 24.04 to 26.04, see [Upgrade Ubuntu](/manual/configuration/updates#upgrade-ubuntu). Long-term support releases provide the stability and package predictability that Omabuntu's toolchain depends on, and they are the only versions officially supported.
 
 Installing on a non-LTS release is possible but **not recommended**. You may encounter package conflicts, missing dependencies, or mirror inconsistencies that are not present on LTS systems. Resolving those issues would be entirely up to you, no guarantees are made and no bug reports related to non-LTS compatibility will be addressed. If you run into problems, the [troubleshooting](/manual/setup/troubleshooting#non-lts-ubuntu) section has some pointers.
 

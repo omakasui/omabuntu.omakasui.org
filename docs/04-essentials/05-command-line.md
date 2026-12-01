@@ -28,6 +28,7 @@ Tab completion is enabled in bash for groups, commands, and their arguments.
 | Command                         | Action                               |
 | ------------------------------- | ------------------------------------ |
 | `omakub update`                 | Update Omabuntu and system packages  |
+| `omakub update release`         | Upgrade Ubuntu to the next LTS       |
 | `omakub version`                | Show the installed version           |
 | `omakub theme list`             | List available themes                |
 | `omakub theme set <name>`       | Apply a theme                        |

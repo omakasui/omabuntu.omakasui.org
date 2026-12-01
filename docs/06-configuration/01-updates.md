@@ -13,6 +13,21 @@ From the terminal, `omakub update` does the same thing. `omakub update available
 
 If an update leaves the system in a bad state, see [Troubleshooting](/manual/setup/troubleshooting).
 
+## Upgrade Ubuntu
+
+`omakub update release` upgrades Ubuntu to the next LTS, currently from 24.04 to 26.04, and brings Omabuntu along.
+
+```bash
+omakub update release
+```
+
+It updates the system first, then runs Ubuntu's own upgrader. Ubuntu's upgrader disables the third-party repositories and leaves some apps and GNOME extensions behind, so after the reboot a terminal opens at the first login and finishes the Omabuntu side: repositories, packages, GNOME extensions, boot splash and login screen. Let it run to the end, then reboot once more.
+
+> [!warning]
+> A release upgrade cannot be undone. Back up your data first, and keep the computer on power until the repair at the first login is done.
+
+Ubuntu no longer offers release upgrades on its own, since they leave Omabuntu half-broken. If you already ran `do-release-upgrade` yourself, run `omakub update`: it notices the new release and runs the same repair.
+
 ## Development Channel
 
 Omabuntu installs on the _stable_ channel, which tracks the `main` branch and is released only after a testing period.
