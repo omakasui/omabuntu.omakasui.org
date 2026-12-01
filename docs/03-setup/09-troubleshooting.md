@@ -89,7 +89,7 @@ mise install --force
 
 `Walker` works correctly on both _Wayland_ and _X11_ sessions.
 
-However, when running under _X11_, some visual styles may not be applied exactly as intended due to minor incompatibilities. This can result in a slightly less polished appearance compared to the Wayland experience, but functionality is not affected.
+Under _X11_ Walker runs as a regular window, which doesn't resize itself to its content: Omabuntu sizes the menus and pickers up front so every entry is visible. Some visual styles may still not be applied exactly as intended, which can make it look slightly less polished than under Wayland, but functionality is not affected.
 
 If you are using _Wayland_, you will get the intended visual experience. On _X11_, expect small cosmetic differences only.
 
