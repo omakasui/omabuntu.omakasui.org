@@ -37,10 +37,10 @@ To move the focused window to another workspace, use `Shift + Super + 1/2/3/4/5/
 
 Applications can be launched or focused in three ways:
 
-- `Alt + 1`, `Alt + 2`, and so on start or focus applications based on their position in the dock.
+- `Alt + 1`, `Alt + 2`, and so on start or focus applications based on their position among the favorites.
 
 - `Super + Space` opens the application launcher (Walker). Type the application name and press `Enter`.
 
-- `Super` to reveal the dock and use the mouse if needed. The “Show Apps” icon displays all installed applications.
+- `Super` opens the Activities overview, with the favorites in the dash at the bottom. The “Show Apps” icon there displays all installed applications. Omabuntu turns off the Ubuntu Dock, so the dash is only visible in the overview.
 
 You can always close an application using `Super + W`.

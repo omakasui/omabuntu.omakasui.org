@@ -31,7 +31,7 @@ Firefox and Zen get a `policies.json` and native Wayland mode instead, enabling 
 
 ### Signing Into a Google Account
 
-The open-source Chromium build doesn't ship the OAuth credentials Google requires, so account sign-in fails out of the box. Run _Install > Service > Chromium Account_, or:
+The open-source Chromium build doesn't ship the OAuth credentials Google requires, so account sign-in fails out of the box. Add them with:
 
 ```bash
 omakub install chromium google account

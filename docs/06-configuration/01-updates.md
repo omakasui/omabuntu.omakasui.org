@@ -8,6 +8,8 @@ This pulls the latest Omabuntu code and configs, runs any pending migrations to 
 
 From the terminal, `omakub update` does the same thing. `omakub update available` checks whether a newer version exists without installing anything.
 
+The update keeps the computer awake while it repairs packages after a release upgrade, and its output is saved to `/tmp/omakub-update.log`.
+
 > [!warning]
 > Avoid running `sudo apt upgrade` on its own. It updates packages but skips the migrations and config updates that keep your system in sync with the Omabuntu release, so you can end up on new packages with old configuration.
 
@@ -28,14 +30,26 @@ It updates the system first, then runs Ubuntu's own upgrader. Ubuntu's upgrader 
 
 Ubuntu no longer offers release upgrades on its own, since they leave Omabuntu half-broken. If you already ran `do-release-upgrade` yourself, run `omakub update`: it notices the new release and runs the same repair.
 
-## Development Channel
+## Channels
 
 Omabuntu installs on the _stable_ channel, which tracks the `main` branch and is released only after a testing period.
 
+The _rc_ channel tracks the `rc` branch, the release candidate of the next version, with the packages of the dev channel. It's the place to test a release before it ships.
+
 The _dev_ channel tracks new features as they land. It's meant for developers, but it's also the right place if you want to try things early and report back.
 
-Switch via _Update > Channel_ in the Omabuntu menu. The APT sources follow the channel automatically.
+Switch via _Update > Channel_ in the Omabuntu menu, or with `omakub channel set <stable|rc|dev>`. The APT sources follow the channel automatically, and an update runs right away.
 
 ## Restore Default Configs
 
 If you've customized a configuration and want to go back to the Omabuntu defaults, you can restore individual configs via _Update > Config_ in the Omabuntu menu. Available options include GNOME settings, GDM, keybindings, Plymouth, Starship, Tmux and Walker.
+
+## Other Updates
+
+The _Update_ menu also has:
+
+- _Themes_: pull the latest version of the themes you installed from git (`omakub theme update`)
+- _Process_: restart Walker, if the launcher stops responding
+- _Hardware_: restart the audio system (PipeWire)
+- _Firmware_: update the firmware with fwupd (`omakub update firmware`)
+- _Password_: change your user password

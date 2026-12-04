@@ -14,8 +14,10 @@ Recognized formats: `jpg`, `jpeg`, `png`, `gif`, `bmp`, `webp`.
 
 ```bash
 omakub theme bg set ~/Pictures/wallpaper.jpg
-omakub theme bg set ~/Pictures/wallpaper.jpg center   # zoom, center, stretch, fill, fit, spanned
+omakub theme bg set ~/Pictures/wallpaper.jpg centered   # how it fits the screen
 omakub theme bg next
 ```
+
+The second argument is GNOME's picture option: `zoom` (the default), `centered`, `scaled`, `stretched`, `wallpaper`, `spanned`, or `none`.
 
 If you're looking for high-quality wallpapers, a large curated collection is available in the [dharmx/walls repository](https://github.com/dharmx/walls) on GitHub.

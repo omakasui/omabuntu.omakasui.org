@@ -6,17 +6,21 @@ If you encounter any errors, this section is a good place to start troubleshooti
 
 `omakub reinstall` restores the default packages and configs. Your own files are untouched, but customized Omabuntu configs are overwritten. To reset a single config instead, use _Update > Config_ in the Omabuntu Menu.
 
-Migration backups are kept in `~/.local/share/omakub-backup-{timestamp}/`.
+The backup made when [migrating from Omakub](/manual/setup/migration) is kept in `~/.local/share/omakub-backup-{timestamp}/`.
 
 ## Diagnostics
 
-`omakub debug` collects system state into `/tmp/omakub-debug.log`: version and branch, hardware, session type, GNOME extensions, installed packages, and recent kernel messages. Attach it when reporting an issue.
+`omakub debug` collects system state into `/tmp/omakub-debug.log`: the Omabuntu branch, the Ubuntu release and kernel, CPU, memory, disks and PCI devices, kernel messages, the warnings and errors of the current boot, and the packages you installed. Attach it when reporting an issue.
 
 ```bash
-omakub debug              # write the log
+omakub debug              # write the log, then upload, view or save it
 omakub debug --print      # write it and print it
 omakub debug --no-sudo    # skip the dmesg section, no sudo needed
 ```
+
+Without `--print`, it asks what to do with the log: upload it to [0x0.st](https://0x0.st) for a link that expires after 24 hours, view it, or save a copy in the current directory.
+
+The output of the last `omakub update` is kept in `/tmp/omakub-update.log`, until the next reboot.
 
 ## Installation
 
@@ -36,11 +40,11 @@ Ensure you have sudo privileges:
 sudo -v
 ```
 
-### LVM Encryption
+### LVM and Disk Encryption
 
-If the system disk is encrypted using LVM, Omabuntu will not apply the Plymouth customization.
+If the root filesystem is on LVM or an encrypted volume, the installer will not apply the Plymouth customization.
 
-This is intentional. Encrypted LVM setups require an early password prompt during boot, and overriding the default Plymouth behavior can interfere with that flow. To avoid breaking the unlock process, the migration simply skips the Plymouth customization when disk encryption is detected.
+This is intentional. Encrypted setups require an early password prompt during boot, and overriding the default Plymouth behavior can interfere with that flow. To avoid breaking the unlock process, the installer skips the Plymouth customization whenever `/etc/fstab` mounts a device-mapper volume, encrypted or not.
 
 The system will boot normally using the default configuration required for encrypted volumes.
 
@@ -58,11 +62,11 @@ cat /var/log/omabuntu-install.log
 
 ### Restore from backup
 
-Automatic backups are stored in `~/.local/share/omakub-backup-{timestamp}/`. You can manually restore specific files:
+Before migrating, the script copies your Omakub checkout to `~/.local/share/omakub-backup-{timestamp}/omakub` and your `~/.bashrc` to `bashrc.bak` in the same folder. To put the Omakub checkout back:
 
 ```bash
 rm -rf ~/.local/share/omakub
-cp -r ~/.local/share/omakub-backup-{timestamp} ~/.local/share/omakub
+cp -r ~/.local/share/omakub-backup-{timestamp}/omakub ~/.local/share/omakub
 ```
 
 ## Release Upgrade
@@ -101,7 +105,7 @@ Omabuntu is designed and tested against Ubuntu LTS releases. If you are running 
 
 Non-LTS releases may use different package versions or have packages unavailable in the standard repositories. The Omakasui APT repository targets LTS codenames, so installing Omabuntu packages on a non-LTS release may fail or install an incompatible version.
 
-If this happens, check whether the non-LTS codename is listed in the repository sources at `/etc/apt/sources.list.d/omakasui.sources`. You may need to manually point it to the closest LTS codename, understanding that this is unsupported and may cause instability.
+If this happens, check whether the non-LTS codename is listed in the repository sources at `/etc/apt/sources.list.d/omakasui.sources` and `/etc/apt/sources.list.d/omakasui-core.sources`. You may need to manually point it to the closest LTS codename, understanding that this is unsupported and may cause instability.
 
 ### APT Mirror Inconsistencies
 

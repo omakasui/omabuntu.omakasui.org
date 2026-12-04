@@ -6,7 +6,7 @@ Pick a Nerd Font variant if you switch: the prompt, the Omabuntu Menu, and most 
 
 ## Changing the Font
 
-_Style > Font_ in the Omabuntu Menu switches the monospace font, and _Style > Font > Size_ adjusts the size. The change applies to the terminal, Neovim, and the other themed applications at once.
+_Style > Font_ in the Omabuntu Menu switches the terminal font, and _Style > Font > Size_ adjusts the size. The change applies to Alacritty, Ghostty, and kitty at once, and Neovim and the TUIs follow since they run inside the terminal. Ghostty needs a restart to pick it up. Other applications, such as VSCode, keep their own font setting.
 
 ```bash
 omakub font list                            # every monospace font on the system
@@ -32,7 +32,7 @@ omakub install font jetbrains-mono
 omakub remove font jetbrains-mono
 ```
 
-Remove them again from _Remove > Style > Font_.
+If the font doesn't switch on its own after installing, pick it from _Style > Font_. Remove them again from _Remove > Style > Font_.
 
 Any font you drop into `~/.local/share/fonts` shows up in `omakub font list` after `fc-cache -f`.
 

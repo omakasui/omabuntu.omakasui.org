@@ -10,20 +10,20 @@ The primary way to install and remove applications in Omabuntu is through the Om
 - **Browser** — Web browsers (Chrome, Edge, Brave, Firefox, Zen)
 - **Editor** — Code editors (VSCode, Cursor, Zed, Doom Emacs)
 - **Terminal** — Terminal emulators (Alacritty, Ghostty, Kitty)
-- **Development** — Languages and databases (Ruby on Rails, JavaScript, Go, PHP, Python, Elixir, Zig, Rust, Java, .NET, OCaml, Clojure, Scala)
-- **Utility** — Utilities (Flameshot, Pinta, Starship, and more)
+- **Development** — Languages and databases (Ruby on Rails, JavaScript, Go, PHP, Python, Elixir, Zig, Rust, Java, .NET, OCaml, Clojure, Scala, and databases in Docker)
+- **Utility** — Reinstall a base utility you removed (Flameshot, Pinta, Starship, Xournal++)
 - **AI** — AI tools (Ollama)
 - **Gaming** — Games (Steam, RetroArch, Minecraft)
 
-Apps installed through these menus can be removed via the corresponding _Remove_ submenus (Package, Web App, TUI, Style, Browser, Development, AI, Gaming, Preinstalls). This also works for the apps that come pre-installed, letting you revert to a lean base at any time.
+_Remove_ has its own submenus for Web App, TUI, Style, Browser, Development, AI, and Gaming. Apps from _Service_, _Editor_, _Terminal_, and _Utility_ have no counterpart there: remove them from _Remove > Package_. _Remove > Preinstalls_ sweeps out the preinstalled extras in one go, letting you revert to a lean base at any time.
 
 ## APT Package Browser
 
 Beyond the curated app list, Omabuntu provides direct access to the full APT package repository through the menu. Go to _Install > Package_ in the Omabuntu Menu to open an interactive `fzf`-based browser that lists all available APT packages. You can:
 
 - **Search** by typing part of the package name
-- **Preview** the package description with `Alt + P`
-- **Scroll** through the preview with `Alt + J` / `Alt + K`
+- **Preview** the package description, shown by default; `Alt + P` hides or shows it
+- **Scroll** through the preview with `Alt + J` / `Alt + K`, or by half a page with `Alt + D` / `Alt + U`
 - **Select multiple packages** with `Tab`
 - **Confirm** with `Enter`
 
@@ -35,7 +35,7 @@ To remove APT packages, go to _Remove > Package_ in the Omabuntu Menu. This show
 
 Omabuntu ships with [Flatpak](https://flatpak.org) and the [Flathub](https://flathub.org) repository configured. Snap is not present. Flatpak apps are sandboxed and install cleanly alongside system packages.
 
-Several pre-installed apps are distributed as Flatpaks. You can also install additional Flatpaks manually:
+No app is installed as a Flatpak by default; Steam and RetroArch from _Install > Gaming_ are. You can also install Flatpaks manually:
 
 ```bash
 flatpak install flathub <app-id>

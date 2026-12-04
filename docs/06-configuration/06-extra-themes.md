@@ -23,6 +23,7 @@ Omabuntu uses a file called `gtk.theme` to define the GTK theme and, by default,
 The value inside `gtk.theme` determines the overall visual style. Available variants include:
 
 - Yaru
+- Yaru-bark
 - Yaru-blue
 - Yaru-dark
 - Yaru-magenta
@@ -34,7 +35,7 @@ The value inside `gtk.theme` determines the overall visual style. Available vari
 - Yaru-wartybrown
 - Yaru-yellow
 
-If no other overrides are present, the icon theme follows the GTK theme automatically.
+Without a `gtk.theme`, Omabuntu uses `Yaru-blue`. If no other overrides are present, the icon theme follows the GTK theme automatically.
 
 To override specific components:
 
@@ -47,12 +48,24 @@ When these files exist, they take precedence over the default behavior defined i
 
 GNOME accent color is configured separately through `accent.theme`.
 
-This file must contain only the accent name. It does not affect the GTK theme or the icon set, and it is handled independently from `gtk.theme`.
+This file must contain only the accent name. It does not affect the GTK theme or the icon set, and it is handled independently from `gtk.theme`. Without an `accent.theme`, the accent is orange.
 
 ### Distributing your theme
 
-If you’d like to share your theme with others, you can publish it on a public Git repository (for example, GitHub). Then it can be installed via _Install > Theme_ in the Omabuntu menu by providing the repository URL.
+If you’d like to share your theme with others, you can publish it on a public Git repository (for example, GitHub). Then it can be installed via _Install > Style > Theme_ in the Omabuntu menu by providing the repository URL.
 
-It’s recommended to follow the naming convention `omabuntu-[themename]-theme`, so the theme will appear correctly as `[themename]` in the theme selection menu after installation.
+Name the repository `omakub-[themename]-theme`, or `omakasui-[themename]-theme` for themes designed to work across the Omakasui setups: the prefix and the `-theme` suffix are stripped, so the theme appears as `[themename]` in the theme selection menu. Any other prefix stays part of the name.
 
-You can also install themes preceded by `omakasui-`, these are themes designed to be compatible with other setups present on Omakasui.
+## Themed Templates
+
+Omabuntu generates the configuration of several applications from the active theme's `colors.toml`, through templates in `~/.local/share/omakub/default/themed/`. A template of your own in `~/.config/omakub/themed/`, such as `alacritty.toml.tpl`, takes priority over the built-in one with the same name, and can also theme an application Omabuntu doesn't cover. `~/.config/omakub/themed/alacritty.toml.tpl.sample` documents the placeholders.
+
+A file with the same name in a theme's own folder wins over both.
+
+## VSCode
+
+VSCode, VSCode Insiders, and VSCodium follow the active theme. To keep your own theme in one of them, create `~/.local/state/omakub/toggles/skip-vscode-theme-changes` (or `skip-vscode-insiders-theme-changes`, `skip-codium-theme-changes`).
+
+## Menu Extensions
+
+`~/.config/omakub/extensions/menu.sh`, if present, is sourced by the Omabuntu Menu after its own functions: redefine one of them there to change or extend a menu.

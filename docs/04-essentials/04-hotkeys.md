@@ -11,16 +11,17 @@ A carefully crafted set of keyboard shortcuts is included with Omabuntu to enhan
 
 | Hotkey                              | Action                                 |
 | ----------------------------------- | -------------------------------------- |
-| `Super` + `Space`                   | Applications launcher / Input source   |
+| `Super` + `Space`                   | Applications launcher                  |
 | `Super` + `A`                       | See all applications (app grid)        |
 | `Super` + `Alt` + `Space`           | Omabuntu control menu                  |
 | `Super` + `Escape`                  | Lock/suspend/restart/shutdown computer |
 | `Super` + `W`                       | Close window                           |
 | `Super` + `1-6`                     | Jump to workspace 1-6                  |
 | `Shift` + `Super` + `1-6`           | Move window/app to workspace 1-6       |
-| `Alt` + `1-9`                       | Jump to dock app                       |
+| `Alt` + `1-9`                       | Start or focus favorite app 1-9        |
 | `Shift` + `Super` + `Space`         | Switch input source                    |
 | `Shift` + `Super` + `Alt` + `Space` | Switch input source (backward)         |
+| `Shift` + `Super` + `Escape`        | Release shortcuts captured by an app   |
 
 ## Tiling
 
@@ -30,6 +31,7 @@ A carefully crafted set of keyboard shortcuts is included with Omabuntu to enhan
 | `Shift` + `F11`              | Fullscreen with title bar                                 |
 | `Super` + `Left/Right Arrow` | Fill left/right half                                      |
 | `Super` + `Up Arrow`         | Fill full screen                                          |
+| `Super` + `Backspace`        | Resize window with the keyboard or mouse                  |
 | `Super` + `T`                | Tiling overlay (Tactile)                                  |
 | `Super` + `Control` + `T`    | Tiling settings (Tactile)                                 |
 | `Alt` + `Space`              | Reveal options (including Undecorate to remove title bar) |
@@ -53,9 +55,25 @@ A carefully crafted set of keyboard shortcuts is included with Omabuntu to enhan
 | `Shift` + `Super` + `Alt` + `B` | Web Browser (private/incognito) |
 | `Shift` + `Super` + `F`         | File Manager                    |
 | `Shift` + `Super` + `T`         | Activity (btop)                 |
-| `Shift` + `Super` + `M`         | Music (spotify)                 |
-| `Shift` + `Super` + `N`         | Editor (neovim)                 |
+| `Shift` + `Super` + `M`         | Music (Spotify, once installed) |
+| `Shift` + `Super` + `N`         | Editor (`$EDITOR`, Neovim)      |
 | `Shift` + `Super` + `D`         | Docker (lazydocker)             |
+
+## Web Apps
+
+| Hotkey                  | Action  |
+| ----------------------- | ------- |
+| `Shift` + `Super` + `A` | ChatGPT |
+| `Shift` + `Super` + `Y` | YouTube |
+| `Shift` + `Super` + `H` | GitHub  |
+
+They open in the default browser as [web apps](/manual/applications/web-apps).
+
+## Media
+
+| Hotkey                | Action                                                    |
+| --------------------- | --------------------------------------------------------- |
+| `Shift` + `AudioPlay` | Next track, for keyboards with a single play/pause button |
 
 ## Capture
 
@@ -114,6 +132,7 @@ Tmux is preconfigured with `Ctrl + Space` as the prefix key (`Ctrl + B` also wor
 | `Prefix` + `R`                        | Rename session          |
 | `Prefix` + `K`                        | Close session           |
 | `Alt` + `Up/Down`                     | Previous/next session   |
+| `Prefix` + `P/N`                      | Previous/next session   |
 | `Prefix` + `q`                        | Reload configuration    |
 | `Prefix` + `?`                        | Show all keybindings    |
 
@@ -129,7 +148,7 @@ Tmux is preconfigured with `Ctrl + Space` as the prefix key (`Ctrl + B` also wor
 
 ## Apple Display Brightness Control
 
-When the optional ASDControl is installed:
+For Apple displays, through ASDControl, which Omabuntu installs:
 
 | Hotkey                     | Action                        |
 | -------------------------- | ----------------------------- |
@@ -193,6 +212,7 @@ See all the [Neovim hotkeys](https://www.lazyvim.org/keymaps) configured by Lazy
 | `CapsLock` + `M` + `G` | 👋    | greeting   |
 | `CapsLock` + `M` + `A` | 💪    | arm        |
 | `CapsLock` + `M` + `B` | 🤯    | blowing    |
+| `CapsLock` + `M` + `I` | 😉    | wink       |
 
 ## Quick Completions
 

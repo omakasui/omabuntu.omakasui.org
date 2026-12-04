@@ -1,6 +1,6 @@
 # Migration
 
-Migrate from an existing [Omakub](https://omakub.org) installation to Omabuntu
+Migrate from an existing [Omakub](https://omarchy.org/omakub) installation to Omabuntu
 
 ## Before You Start
 
@@ -9,7 +9,9 @@ Migrate from an existing [Omakub](https://omakub.org) installation to Omabuntu
 
 If you already have Omakub installed on your system and want to switch to Omabuntu, the migration script makes this transition smoother by preserving your existing configurations where possible while applying Omabuntu's enhancements.
 
-During the process, your current Omakub setup is backed up, repository references are updated, and Omabuntu-specific customizations are applied. Your personal settings and data are preserved, and any additional Omabuntu components are installed automatically.
+During the process, your current Omakub setup is backed up, repository references are updated, and Omabuntu-specific customizations are applied. Your personal data is preserved, and any additional Omabuntu components are installed automatically.
+
+A few things Omakub installed are removed on the way: Google Chrome, tldr and Ulauncher, Omakub's own launchers in `~/.local/share/applications` (About, Activity, Basecamp, Docker, HEY, Neovim, Omakub, WhatsApp) with their icons, and `~/.inputrc`. Omabuntu replaces them with its own.
 
 ## Prerequisites
 
@@ -18,7 +20,7 @@ Before starting, make sure you have:
 - An existing Omakub installation
 - A stable internet connection
 - Administrative privileges (sudo access)
-- At least 5GB of free disk space to store backups
+- Enough free disk space for a copy of `~/.local/share/omakub`, the backup the script makes, plus the new packages
 
 > [!note]
 > Migration works best from recent Omakub versions. If your Omakub installation is significantly outdated, consider a fresh Omabuntu install instead.

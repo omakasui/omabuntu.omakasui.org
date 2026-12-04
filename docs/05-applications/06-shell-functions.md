@@ -49,7 +49,7 @@ These functions automate common multi-pane Tmux window layouts.
 
 ### tdl — dev layout
 
-Opens Neovim, an AI tool, and a terminal in a single window:
+Opens your editor (`$EDITOR`, Neovim by default), an AI tool, and a terminal in a single window:
 
 ```bash
 tdl claude        # editor on left, claude on right (30%), terminal at bottom (15%)
@@ -69,7 +69,7 @@ tdlm claude       # one window per child dir, each with editor + claude pane
 Splits the window into N panes all running the same command:
 
 ```bash
-tsl 4 claude      # four side-by-side panes each running `claude`
+tsl 4 claude      # four panes in a tiled grid, each running `claude`
 ```
 
 ## Transcoding
@@ -81,13 +81,14 @@ These are thin wrappers around `omakub transcode`. See [Desktop Tools](/manual/a
 ```bash
 transcode-video-1080p input.mov      # 1080p mp4
 transcode-video-4K input.mov         # 4K mp4
-transcode-video-gif input.mov        # animated gif
+transcode-video-gif input.mov        # animated gif, 1080p
 ```
 
 ### Images
 
 ```bash
 img2jpg photo.png                    # JPG, high resolution
+img2jpg-large photo.png              # same as img2jpg
 img2jpg-medium photo.tiff            # JPG, medium resolution
 img2jpg-small photo.tiff             # JPG, low resolution
 img2png photo.jpg                    # PNG, high resolution

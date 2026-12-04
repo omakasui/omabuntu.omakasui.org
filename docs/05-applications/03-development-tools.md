@@ -1,8 +1,10 @@
 # Development Tools
 
-Mise, Docker, and the GitHub CLI are installed on every Omabuntu system.
+Mise, Docker, and the GitHub CLI are installed on every Omabuntu system, along with the latest Node.js through Mise.
 
-Language runtimes are optional. _Install > Development_ in the Omabuntu Menu covers Ruby on Rails, Node.js, Bun, Deno, Go, PHP, Python, Elixir, Zig, Rust, Java, .NET, OCaml, Clojure, and Scala, or use `omakub install dev-env <name>` and `omakub remove dev-env <name>`.
+Language runtimes are optional. _Install > Development_ in the Omabuntu Menu covers Ruby on Rails, Node.js, Bun, Deno, Go, PHP, Python, Elixir and Phoenix, Zig, Rust, Java, .NET, OCaml, Clojure, and Scala, or use `omakub install dev-env <name>` and `omakub remove dev-env <name>`.
+
+_Install > Development > Databases_ runs MySQL, PostgreSQL, MariaDB, Redis, MongoDB, or MSSQL in a Docker container set up for development, also available as `omakub install docker-dbs`.
 
 ## Editors
 
@@ -26,6 +28,8 @@ Or globally:
 ```bash
 mise use -g ruby@3.4
 ```
+
+Omabuntu creates `~/Work` with a `.mise.toml` that adds each project's `./bin` to the `PATH`, for every project under that folder.
 
 ## Docker
 

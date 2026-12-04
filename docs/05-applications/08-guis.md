@@ -6,7 +6,7 @@ Omabuntu installs a curated set of GUI applications out of the box, with more av
 
 **Nautilus** is the file manager. `Shift + Super + F` opens it. `Ctrl + L` lets you type a path, and `Space` on any file gives a quick preview without opening it (via GNOME Sushi).
 
-Double-clicking follows sensible defaults: images open in imv, video in mpv, PDFs in mupdf, plain text in Neovim.
+Double-clicking follows sensible defaults: video opens in mpv, PDFs in the GNOME document viewer, plain text and source files in Neovim. Images keep Ubuntu's default viewer; pick imv from _Open With_ to use it instead.
 
 Plug in a USB stick or SD card and it's mounted automatically. For anything more involved, like formatting a drive or checking SMART health, launch **Disks** from the app grid (`Super + A`).
 
@@ -15,7 +15,7 @@ Two Omabuntu actions are added to the right-click menu:
 - **Send with LocalSend** hands the file or folder to [LocalSend](/manual/applications/desktop-tools) for transfer to another device
 - **Transcode** converts a picture or video to another format and resolution
 
-Omabuntu also sets Nautilus to open your default terminal from the _Open in Terminal_ entry, rather than GNOME Terminal.
+When you switch terminal from _Install > Terminal_, Omabuntu also points Nautilus' _Open in Terminal_ entry at it.
 
 ## Media Viewers
 
@@ -24,8 +24,7 @@ Omabuntu also sets Nautilus to open your default terminal from the _Open in Term
 | Hotkey                 | Action                                 |
 | ---------------------- | -------------------------------------- |
 | `Ctrl` + `P`           | Print the current image                |
-| `Ctrl` + `R`           | Rotate 90 degrees                      |
-| `Ctrl` + `E`           | Edit in Satty and quit                 |
+| `Ctrl` + `R`           | Rotate the file on disk by 90 degrees  |
 | `Ctrl` + `X`           | Move to Trash and quit                 |
 | `Ctrl` + `Shift` + `X` | Move to Trash and go to the next image |
 
@@ -43,7 +42,7 @@ GNOME's built-in screen recorder is available via `Ctrl + Shift + Alt + R`. Reco
 
 **Xournal++** is a note-taking app ideal for annotating PDFs with a stylus or mouse.
 
-**mupdf** is a fast, minimal PDF and document viewer. Open files from the terminal: `mupdf file.pdf`.
+**Pinta** is a simple image editor, for cropping, resizing, and quick touch-ups.
 
 ## GNOME Utilities
 

@@ -1,6 +1,6 @@
 # Desktop Tools
 
-Three small utilities built into Omabuntu, reachable from _Trigger_ in the Omabuntu Menu or by hotkey.
+Three small utilities built into Omabuntu, reachable from _Trigger_ in the Omabuntu Menu or by hotkey. _Trigger > Toggle_ also switches the night light on and off, like `Super + Ctrl + N`.
 
 ## Reminders
 
@@ -39,18 +39,18 @@ omakub transcode ~/Pictures/photo.heic jpg medium
 | Pictures | `jpg`, `png` | `high`, `medium`, `low` |
 | Videos   | `mp4`, `gif` | `4k`, `1080p`, `720p`   |
 
-The output lands next to the input as `name-<resolution>.<format>`. The original is left alone.
+The output lands next to the input as `name-<resolution>.<format>`, and is copied to the clipboard so you can paste it straight into a chat or an email. The original is left alone.
 
-`Super + Ctrl + .` opens the interactive picker. Files and folders also have a **Transcode** entry in the Nautilus right-click menu.
+`Super + Ctrl + .` opens the interactive picker. Pictures and videos also have a **Transcode** entry in the Nautilus right-click menu.
 
-`omakub transcode ascii` turns a PNG or SVG into text art, which is what the About screen uses. See [Branding](/manual/configuration/branding).
+`omakub transcode ascii` turns a PNG or SVG into text art. See [Branding](/manual/configuration/branding#about-screen).
 
 ## Sharing
 
-Send files to another device with [LocalSend](https://localsend.org), over the local network and without an account. LocalSend must be installed first, from _Install > Service > LocalSend_.
+Send files to another device with [LocalSend](https://localsend.org), over the local network and without an account. LocalSend is installed with Omabuntu.
 
 ```bash
-omakub share clipboard                    # send the current clipboard as a text file
+omakub share clipboard                    # send the current clipboard as a text file (Wayland only)
 omakub share file ~/Downloads/report.pdf
 omakub share file                         # pick files with fzf, Tab for multiple
 omakub share folder

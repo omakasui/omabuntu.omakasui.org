@@ -1,6 +1,6 @@
 # Why Omabuntu?
 
-Omabuntu is a spin-off of [Omakub](https://omakub.org), the Ubuntu setup tool created by [DHH](https://dhh.dk) that turns a fresh system into a modern development environment. It takes the same core concepts and goals, but integrates them with the mindset and approach of [Omarchy](https://omarchy.org).
+Omabuntu is a spin-off of [Omakub](https://omarchy.org/omakub), the Ubuntu setup tool created by [DHH](https://dhh.dk) that turns a fresh system into a modern development environment. It takes the same core concepts and goals, but integrates them with the mindset and approach of [Omarchy](https://omarchy.org).
 
 Although Omakub has reached a mature and complete stage, I believe there’s still room for growth... and that’s where _Omabuntu_ comes in. It takes inspiration from the work done with Omarchy, bringing a fresh approach to the same foundation. Its structure, themes, and menus go beyond what comes by default with Omakub or Ubuntu, making it easier to contribute, maintain, and improve the overall ecosystem. It also simplifies the creation of themes and customizations, which were previously more difficult to achieve in Omakub.
 

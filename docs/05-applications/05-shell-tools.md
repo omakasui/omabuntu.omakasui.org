@@ -32,6 +32,29 @@ ripgrep is also used by Neovim's `Space S G` (search file content).
 
 [Zoxide](https://github.com/ajeetdsouza/zoxide) replaces `cd` with a smart directory jumper. It remembers directories you've visited, so you can jump to them by typing just part of the path or name. For example, if you frequently visit `~/projects/omabuntu`, you can jump there from anywhere by running `z omabuntu`.
 
+`cd` itself is aliased to a wrapper that changes to the directory when it exists, and falls back to Zoxide otherwise, so `cd omabuntu` works too.
+
+## Aliases
+
+Short aliases for the tools you type most:
+
+| Alias               | Runs                                                      |
+| ------------------- | --------------------------------------------------------- |
+| `g`                 | `git`                                                     |
+| `gcm`               | `git commit -m`                                           |
+| `gcam`              | `git commit -a -m`                                        |
+| `gcad`              | `git commit -a --amend`                                   |
+| `d`                 | `docker`                                                  |
+| `r`                 | `rails`                                                   |
+| `lzg`               | `lazygit`                                                 |
+| `lzd`               | `lazydocker`                                              |
+| `n`                 | `nvim`, or `nvim .` with no arguments                     |
+| `t`                 | Attach to the Tmux session, or start one named `Work`     |
+| `eff`               | Pick a file with `ff` and open it in `$EDITOR`            |
+| `sff <dest>`        | Pick a file with `ff`, newest first, and `scp` it to dest |
+| `open <file>`       | Open with the default application                         |
+| `..`, `...`, `....` | Go up one, two, or three directories                      |
+
 ## Starship
 
 [Starship](https://starship.rs) is the shell prompt. It shows Git status, language runtime versions, and other context automatically. Configuration lives in `~/.config/starship.toml`.

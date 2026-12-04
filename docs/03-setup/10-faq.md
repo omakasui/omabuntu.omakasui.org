@@ -16,7 +16,7 @@ That moves it to the right Alt key. Any [xkb compose option](https://man.archlin
 
 ## Why can't I sign into my Google account in Chromium?
 
-The plain open-source Chromium build doesn't ship the OAuth credentials Google requires. Run _Install > Service > Chromium Account_ in the Omabuntu Menu, then restart the browser. See [Browsers](/manual/applications/browsers).
+The plain open-source Chromium build doesn't ship the OAuth credentials Google requires. Run `omakub install chromium google account`, then restart the browser. See [Browsers](/manual/applications/browsers).
 
 ## How do I get rid of all the extra software?
 
@@ -24,7 +24,7 @@ Run _Remove > Package_ to browse everything installed, select what you want gone
 
 _Remove > Web App_ removes preinstalled web apps, and _Remove > TUI_ the terminal app launchers.
 
-To sweep out the preinstalled extras in one go, use _Remove > Preinstalls_. It removes the web apps, the TUI wrappers, the AI command wrappers, and the optional desktop applications together.
+To sweep out the preinstalled extras in one go, use _Remove > Preinstalls_. It removes the web apps, the TUI wrappers, most AI command wrappers (`ghui` stays), and LibreOffice, Xournal++, Pinta and Lazydocker together.
 
 ## How do I change the default terminal, editor, or browser?
 
@@ -38,7 +38,7 @@ _Setup > DNS_ in the Omabuntu Menu, or `omakub setup dns Cloudflare`. See [Defau
 
 Omabuntu removes them and points those XDG directories at your home folder. They collect clutter and nothing in Omabuntu uses them.
 
-The file manager sidebar is set up with Downloads, Projects, Pictures, and Videos instead. Edit `~/.config/gtk-3.0/bookmarks` to change that, or drag a folder onto the sidebar.
+The file manager sidebar is set up with Downloads, Projects, Pictures, and Videos instead. The `Projects` bookmark points to `~/Projects`, which Omabuntu doesn't create: make the folder, or replace the bookmark with `~/Work`, the folder Omabuntu sets up for [development](/manual/applications/development-tools). Edit `~/.config/gtk-3.0/bookmarks` to change that, or drag a folder onto the sidebar.
 
 ## Why do I have to reboot after installing?
 

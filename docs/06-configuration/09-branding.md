@@ -1,8 +1,8 @@
 # Branding
 
-The boot splash, the login screen, and the About window can all be replaced. Branding files live in `~/.config/omakub/branding/`.
+The boot splash, the login screen, the product name, and the icons can all be replaced. Branding files live in `~/.config/omakub/branding/`.
 
-The simplest route is to follow a theme: _Style > Plymouth_ in the Omabuntu Menu, or `omakub plymouth set-by-theme "Tokyo Night"`. See [Themes](/manual/essentials/themes). The rest of this page is for picking colors and logos by hand.
+The simplest route is to follow a theme: _Style > Plymouth_ in the Omabuntu Menu, or `omakub plymouth set-by-theme tokyo-night`. See [Themes](/manual/essentials/themes). The rest of this page is for picking colors and logos by hand.
 
 ## Boot Splash
 
@@ -17,7 +17,7 @@ omakub plymouth reset
 Setting the boot splash also syncs the login screen to the same colors and logo.
 
 > [!note]
-> Plymouth changes rebuild the initramfs and need `sudo`. On systems with LVM disk encryption the customization is skipped.
+> Plymouth changes rebuild the initramfs and need `sudo`. The installer leaves the default boot splash on systems with LVM or disk encryption, to keep the unlock prompt safe, but these commands apply the change anyway: test with `omakub plymouth preview` first.
 
 ## Login Screen
 
@@ -29,26 +29,21 @@ omakub gdm set ~/Pictures/wallpaper.png logo.png
 omakub gdm reset
 ```
 
+## Product Name
+
+`~/.config/omakub/branding/brand` holds the name shown in the Omabuntu Menu and in notifications. Change the text in that file to rename them.
+
 ## About Screen
 
-The About window (_About_ in the Omabuntu Menu) shows system information beside an ASCII logo, read from `~/.config/omakub/branding/about.txt`. Change it under _Style > About_:
+The About window (_About_ in the Omabuntu Menu) shows system information with [Fastfetch](/manual/applications/tuis#fastfetch), beside the Ubuntu logo.
 
-- **Edit Text** opens the file in your editor
-- **Set From Image** picks a PNG or SVG from `~/Pictures` and converts it to ASCII
-- **Restore Default** puts the Omabuntu logo back
+> [!note]
+> _Style > About_ and `omakub branding about` write a custom logo to `~/.config/omakub/branding/about.txt`, but the About window doesn't read that file yet, and _Restore Default_ fails. Use them once a release fixes this.
 
-From the terminal:
-
-```bash
-omakub branding about text
-omakub branding about image
-omakub branding about reset
-```
-
-To tune the conversion, run it yourself:
+`omakub transcode ascii` turns a PNG or SVG into text art on its own:
 
 ```bash
-omakub transcode ascii ~/logo.svg ~/.config/omakub/branding/about.txt --width 54 --height 26
+omakub transcode ascii ~/logo.svg ~/logo.txt --width 54 --height 26
 ```
 
 Options: `--width`, `--height`, `--mode braille|block`, `--threshold 0-100`, `--invert`. Braille packs in more detail, block reads better at small sizes.

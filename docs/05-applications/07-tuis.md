@@ -4,7 +4,7 @@ Omabuntu ships a set of powerful terminal user interfaces (TUIs) for managing Gi
 
 ## Lazygit
 
-[Lazygit](https://github.com/jesseduffield/lazygit) is a TUI for Git. Open it from any directory to manage the Git repository and running `lzg`. You can also open it using `Ctrl + G` inside Tmux (the Tmux leader), followed by `g`.
+[Lazygit](https://github.com/jesseduffield/lazygit) is a TUI for Git. Open it by running `lzg` inside a Git repository.
 
 You hop between the different panes using `Tab`. In the Files pane, you select files for staging using `Space`, and then you can create a new commit using `c`. You can see all the commands available using `?`.
 
@@ -20,4 +20,4 @@ It shows CPU, memory, disk, network, and process usage with mouse support.
 
 ## Fastfetch
 
-[Fastfetch](https://github.com/fastfetch-cli/fastfetch) shows system info at a glance. It runs automatically at shell startup, and is also accessible as _About_ in the Omabuntu Menu.
+[Fastfetch](https://github.com/fastfetch-cli/fastfetch) shows system info at a glance. Run `fastfetch`, or open _About_ in the Omabuntu Menu.

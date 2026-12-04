@@ -1,6 +1,6 @@
 # Differences with Omakub
 
-Omabuntu is built on [Omakub](https://omakub.org), the Ubuntu setup tool created by [DHH](https://dhh.dk). It intentionally keeps the same folder structure, naming conventions, and script patterns to stay compatible with the original project. That said, there are meaningful differences and this page covers what changed and why.
+Omabuntu is built on [Omakub](https://omarchy.org/omakub), the Ubuntu setup tool created by [DHH](https://dhh.dk). It intentionally keeps the same folder structure, naming conventions, and script patterns to stay compatible with the original project. That said, there are meaningful differences and this page covers what changed and why.
 
 ## What's Omakub?
 
@@ -36,7 +36,9 @@ Omakub ships a solid set of themes. Omabuntu extends this with additional defaul
 
 ### GNOME Extensions
 
-Both projects configure GNOME extensions. Omabuntu adds [Icon Launcher](https://extensions.gnome.org/extension/9134/icon-launcher/) for a persistent top-bar entry point to the menu, and [Quick Settings Tweaks](https://extensions.gnome.org/extension/5446/quick-settings-tweaker/) and [GNOME 4x UI Improvements](https://extensions.gnome.org/extension/4158/gnome-40-ui-improvements/) for a more refined desktop feel.
+Both projects configure GNOME extensions. Omabuntu adds [Icon Launcher](https://extensions.gnome.org/extension/9134/icon-launcher/) for a persistent top-bar entry point to the menu, [GNOME 4x UI Improvements](https://extensions.gnome.org/extension/4158/gnome-40-ui-improvements/) and [Rounded Window Corners Reborn](https://extensions.gnome.org/extension/7048/rounded-window-corners-reborn/) for a more refined desktop feel, and on Ubuntu 24.04 [Quick Settings Tweaks](https://extensions.gnome.org/extension/5446/quick-settings-tweaker/), which doesn't support the GNOME release of 26.04.
+
+The full set is Tactile, Just Perfection, Blur My Shell, Space Bar, Undecorate, TopHat, Alphabetical App Grid, and the ones above. The Ubuntu Dock, the desktop icons, Ubuntu's tiling assistant and its app indicators are turned off.
 
 ### Custom Plymouth and GDM3
 
@@ -48,7 +50,7 @@ Omakub documents support for Ubuntu 24.04+. Omabuntu explicitly targets LTS rele
 
 ### No Snap
 
-Both projects omit Snap by default. In Omabuntu, this is permanent and enforced during installation. Flatpak and the Omakasui APT repository are used instead.
+Both projects omit Snap by default. In Omabuntu, this is permanent and enforced during installation. Flatpak, the Omakasui APT repositories, and the upstream APT repositories of a few apps (Docker, Mise, Chromium from XtraDeb, and the like) are used instead.
 
 ## What Stays the Same
 
