@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository is archived. The Omabuntu website now lives in [`sites/omabuntu`](https://github.com/omakasui/omakasui.org/tree/main/sites/omabuntu) of [omakasui/omakasui.org](https://github.com/omakasui/omakasui.org), history included.
+
 # omabuntu.omakasui.org
 
 This is the [`omabuntu`](https://github.com/omakasui/omabuntu) website.
